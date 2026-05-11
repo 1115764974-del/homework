@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>多轮对话助手</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>多轮对话助手</h1>
+    <p>请输入你的阿里云百炼 API Key 后开始聊天</p>
+    
+    <div class="api-key-container">
+        <input type="password" id="apiKeyInput" placeholder="输入 API Key">
+    </div>
+
+    <div class="chat-container" id="chatContainer"></div>
+
+    <div class="input-container">
+        <textarea id="userInput" placeholder="输入消息..." rows="2"></textarea>
+        <button id="sendBtn">发送</button>
+        <button id="clearBtn">清空对话</button>
+    </div>
+
+    <div id="loading" class="hidden">加载中...</div>
+    <div id="error" class="hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
