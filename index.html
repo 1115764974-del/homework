@@ -1,32 +1,30 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>多轮对话助手</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>多轮对话助手</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
+  <div class="container">
     <h1>多轮对话助手</h1>
-    <p>请输入你的阿里云百炼 API Key 后开始聊天</p>
-    
-    <div class="api-key-container">
-        <input type="password" id="apiKeyInput" placeholder="输入 API Key">
+
+    <div class="key-input">
+      <label for="apiKey">API Key:</label>
+      <input type="password" id="apiKey" placeholder="输入你的阿里云百炼 API Key">
     </div>
 
-    <div class="chat-container" id="chatContainer"></div>
+    <div id="chatBox" class="chat-box"></div>
 
-    <div class="input-container">
-        <textarea id="userInput" placeholder="输入消息..." rows="2"></textarea>
-        <button id="sendBtn">发送</button>
-        <button id="clearBtn">清空对话</button>
+    <div class="input-area">
+      <textarea id="userInput" placeholder="请输入消息..."></textarea>
+      <button id="sendBtn">发送</button>
+      <button id="clearBtn">清空</button>
     </div>
 
-    <div id="loading" class="hidden">加载中...</div>
-    <div id="error" class="hidden"></div>
-</div>
+    <p id="status" class="status"></p>
+  </div>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
